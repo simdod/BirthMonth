@@ -26,7 +26,7 @@ public class BirthMonth
 
             if(month >= 1 && month <= 12 )
             {
-                System.out.println("Your brith month is: " + month);
+                System.out.println("Your birth month is: " + month);
             }
             else
             {
